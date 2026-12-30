@@ -47,3 +47,9 @@ main a{overflow-wrap:anywhere}
   main{max-width:none;padding:0}
 }
 main{overflow-wrap:anywhere}
+
+.tool{border:1px solid #d8e2d8;background:#f7faf7;padding:1rem;margin:1rem 0}
+.tool label{display:block;margin:.5rem 0}
+.tool input{font:inherit;padding:.35rem .5rem;max-width:9rem}
+.tool button{font:inherit;padding:.5rem 1rem;cursor:pointer;background:#2e4a3d;color:#fff;border:0;border-radius:4px;margin-top:.5rem}
+.tool-out{font-weight:600;margin-top:.8rem}

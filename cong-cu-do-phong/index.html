@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Công cụ đo phòng, tính sơn và kiểm tra móc treo | Trang trí nhà nhỏ</title>
+<meta name="description" content="Ba máy tính miễn phí cho phòng nhỏ: diện tích còn trống sau khi kê giường, tủ, bàn; lượng sơn theo độ phủ ghi trên lon; hệ số dư tải khi treo đồ bằng móc dán.">
+<link rel="canonical" href="https://devlog.click/cong-cu-do-phong/">
+<link rel="stylesheet" href="../style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1934454305970765" crossorigin="anonymous"></script>
+</head>
+<body>
+<header>
+<p class="site-title"><a href="../">Trang trí nhà nhỏ &amp; DIY đồ trang trí</a></p>
+<nav><ul>
+<li><a href="../">Trang chủ</a></li><li><a href="../do-trang-tri-tu-lam/">Đồ trang trí tự làm</a></li><li><a href="../tai-che-do-cu/">Tái chế đồ cũ</a></li><li><a href="../goc-lam-viec-hoc-tap/">Góc làm việc &amp; học tập</a></li><li><a href="../bo-tri-khong-gian-nho/">Bố trí không gian nhỏ</a></li><li><a href="../gioi-thieu/">Giới thiệu</a></li><li><a href="../lien-he/">Liên hệ</a></li>
+</ul></nav>
+</header>
+<main>
+<h1>Công cụ đo phòng, tính sơn và kiểm tra móc treo</h1>
+<p>Ba máy tính dưới đây chạy ngay trên trình duyệt của bạn, không gửi số đo đi đâu. Chúng dùng cho ba việc hay gặp nhất khi trang trí phòng nhỏ: kê đồ sao cho còn lối đi, mua sơn sao cho không thừa quá nhiều, và treo tranh sao cho móc không bị quá tải. Nhập số đo thật của phòng mình, đọc kết quả, rồi đối chiếu với bài hướng dẫn liên quan trước khi mua đồ hay khoan tường.</p>
+<p>Cách đo cho đúng: đo chiều dài và chiều rộng phòng ở chân tường, đo từng món đồ ở chỗ rộng nhất (kể cả tay nắm tủ và chân bàn), và cân món định treo bằng cân nhà bếp nếu có. Số đo càng thật, kết quả càng đáng tin; máy tính chỉ làm phép tính, không thay được việc ướm thử đồ thật trong phòng.</p>
+
+<h2>1. Phòng còn bao nhiêu diện tích trống sau khi kê đồ?</h2>
+<p>Nhập kích thước phòng và ba món đồ lớn nhất. Kết quả cho diện tích sàn, diện tích bị chiếm, phần còn trống và tỉ lệ chiếm chỗ. Phòng ngủ nhỏ thường bắt đầu vướng khi đồ đạc chiếm quá khoảng hai phần ba sàn, vì lối đi, chỗ mở tủ và chỗ kéo ghế đều nằm trong phần còn lại — đây là mốc tham khảo để bạn tự kiểm tra, không phải tiêu chuẩn bắt buộc.</p>
+<div class="tool">
+<label>Chiều dài phòng (m) <input type="number" id="rl" value="3.6" step="0.1" min="0"></label>
+<label>Chiều rộng phòng (m) <input type="number" id="rw" value="3.0" step="0.1" min="0"></label>
+<label>Giường: dài × rộng (m) <input type="number" id="bl" value="2.0" step="0.1" min="0"> × <input type="number" id="bw" value="1.6" step="0.1" min="0"></label>
+<label>Tủ quần áo: dài × sâu (m) <input type="number" id="wl" value="1.6" step="0.1" min="0"> × <input type="number" id="ww" value="0.6" step="0.1" min="0"></label>
+<label>Bàn làm việc: dài × sâu (m) <input type="number" id="dl" value="1.2" step="0.1" min="0"> × <input type="number" id="dw" value="0.6" step="0.1" min="0"></label>
+<button type="button" onclick="calcRoom()">Tính diện tích còn trống</button>
+<p class="tool-out" id="roomOut" aria-live="polite"></p>
+</div>
+<p>Ví dụ tính sẵn: phòng 3,6 × 3,0 m có diện tích 10,8 m². Giường 2,0 × 1,6 m chiếm 3,2 m², tủ 1,6 × 0,6 m chiếm 0,96 m², bàn 1,2 × 0,6 m chiếm 0,72 m²; tổng chiếm 4,88 m², còn trống 5,92 m², tức đồ đạc chiếm khoảng 45% sàn. Với tỉ lệ này, việc bố trí thường nằm ở cách xếp lối đi chứ không phải thiếu diện tích. Đọc thêm cách xếp giường, tủ và bàn trong cùng một phòng ở hướng dẫn <a href="../bo-tri-khong-gian-nho/bo-tri-phong-ngu-nho-giuong-tu-va-ban-trong-mot-phong/">Bố trí phòng ngủ nhỏ: giường, tủ và bàn trong một phòng</a>, và cách chia góc ngủ với góc làm việc ở <a href="../bo-tri-khong-gian-nho/chia-khong-gian-phong-tro-bang-rem-va-ke-mo/">Chia không gian phòng trọ nhỏ bằng rèm và kệ mở</a>.</p>
+
+<h2>2. Cần bao nhiêu sơn cho một bức tường?</h2>
+<p>Độ phủ sơn khác nhau theo hãng và loại sơn, nên máy tính này không tự đặt con số: bạn nhập độ phủ ghi trên lon sơn mình định mua (thường ghi dạng m²/lít cho một lớp). Kết quả là lượng sơn lý thuyết; mua thực tế nên cộng thêm phần hao hụt khi lăn, sơn viền và dặm lại chỗ loang.</p>
+<div class="tool">
+<label>Chiều dài tường (m) <input type="number" id="pl" value="3.6" step="0.1" min="0"></label>
+<label>Chiều cao tường (m) <input type="number" id="ph" value="2.7" step="0.1" min="0"></label>
+<label>Diện tích cửa và cửa sổ trừ ra (m²) <input type="number" id="pd" value="2.0" step="0.1" min="0"></label>
+<label>Số lớp sơn <input type="number" id="pc" value="2" step="1" min="1"></label>
+<label>Độ phủ ghi trên lon (m²/lít/lớp) <input type="number" id="pv" value="10" step="0.5" min="0"></label>
+<button type="button" onclick="calcPaint()">Tính lượng sơn</button>
+<p class="tool-out" id="paintOut" aria-live="polite"></p>
+</div>
+<p>Ví dụ tính sẵn: tường 3,6 × 2,7 m là 9,72 m², trừ 2,0 m² cửa còn 7,72 m²; sơn hai lớp với độ phủ 10 m²/lít/lớp cần khoảng 1,54 lít, nên lon 2 lít là đủ và còn dư ít để dặm. Chọn màu trước khi mua ở hướng dẫn <a href="../bo-tri-khong-gian-nho/dung-mau-son-va-giay-dan-tuong-de-phong-nho-trong-rong-hon/">Dùng màu sơn và giấy dán tường để phòng nhỏ trông rộng hơn</a>; nhà thuê nhớ hỏi chủ nhà trước khi sơn.</p>
+
+<h2>3. Móc treo có đang quá tải không?</h2>
+<p>Nhập cân nặng món định treo và tải trọng tối đa ghi trên bao bì móc. Kết quả cho hệ số dư: tải trọng của móc gấp mấy lần cân nặng món đồ. Móc dán yếu dần theo thời gian, độ ẩm và chất lượng sơn tường, nên hệ số dư càng cao càng yên tâm; gương nặng và khung kính lớn không nên treo bằng móc dán dù phép tính có đạt.</p>
+<div class="tool">
+<label>Cân nặng món đồ (kg) <input type="number" id="hw" value="0.8" step="0.1" min="0"></label>
+<label>Tải trọng ghi trên bao bì móc (kg) <input type="number" id="hl" value="2.0" step="0.1" min="0"></label>
+<label>Số móc cùng chịu lực <input type="number" id="hn" value="1" step="1" min="1"></label>
+<button type="button" onclick="calcHook()">Kiểm tra tải treo</button>
+<p class="tool-out" id="hookOut" aria-live="polite"></p>
+</div>
+<p>Ví dụ tính sẵn: tranh nặng 0,8 kg treo bằng một móc ghi tải 2,0 kg có hệ số dư 2,5 lần. Nếu tranh nặng 1,8 kg trên cùng móc đó, hệ số dư chỉ còn khoảng 1,1 lần — quá sát giới hạn, nên đổi móc tải cao hơn, dùng hai móc chia lực hoặc đặt tranh dựa tường. Cách treo không khoan an toàn cho nhà thuê nằm ở hướng dẫn <a href="../bo-tri-khong-gian-nho/trang-tri-tuong-nha-thue-khong-can-khoan/">Trang trí tường nhà thuê không cần khoan</a>.</p>
+
+<h2>Giới hạn của ba máy tính này</h2>
+<p>Máy tính diện tích giả định đồ đạc là hình chữ nhật đặt trên sàn phẳng; phòng có cột, góc xéo hay cửa mở vào trong sẽ khác. Máy tính sơn không tính độ thấm của tường cũ, sơn lót hay màu đậm phủ màu nhạt. Máy tính móc treo không biết tường nhà bạn là gạch, thạch cao hay sơn yếu. Vì vậy hãy dùng kết quả để loại bỏ phương án rõ ràng không hợp, rồi ướm thử, sơn thử một mảng nhỏ và treo thử món nhẹ trước khi làm thật.</p>
+<p>Bạn cũng có thể in <a href="../danh-sach-kiem-tra/">danh sách kiểm tra</a> đi kèm từng bài để đánh dấu trước khi làm, và gửi số đo phòng của mình qua trang <a href="../lien-he/">Liên hệ</a> nếu muốn đề xuất chủ đề mới.</p>
+</main>
+<footer>
+<p><a href="../gioi-thieu/">Giới thiệu</a> · <a href="../lien-he/">Liên hệ</a> · <a href="../chinh-sach-bao-mat/">Chính sách bảo mật</a> · <a href="../danh-sach-kiem-tra/">Danh sách kiểm tra</a> · <a href="/cong-cu-do-phong/">Công cụ đo phòng</a> · <a href="/tac-gia/">Tác giả</a></p>
+</footer>
+<script>
+function num(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)||v<0?0:v;}
+function fmt(x){return x.toFixed(2).replace('.',',');}
+function calcRoom(){
+  var area=num('rl')*num('rw');
+  var used=num('bl')*num('bw')+num('wl')*num('ww')+num('dl')*num('dw');
+  var out=document.getElementById('roomOut');
+  if(area<=0){out.textContent='Hãy nhập chiều dài và chiều rộng phòng lớn hơn 0.';return;}
+  var free=area-used, pct=used/area*100;
+  var note=free<0?'Đồ đạc đã vượt diện tích sàn: số đo chưa khớp hoặc phòng không chứa hết ba món này.':(pct>66?'Đồ đạc chiếm quá hai phần ba sàn: cân nhắc bỏ bớt, thu nhỏ bàn hoặc đổi tủ cửa lùa.':(pct>50?'Đồ đạc chiếm hơn nửa sàn: xếp lối đi và chỗ mở tủ trước, trang trí sau.':'Tỉ lệ chiếm chỗ còn thoáng: tập trung vào lối đi và ánh sáng.'));
+  out.textContent='Diện tích sàn '+fmt(area)+' m²; đồ đạc chiếm '+fmt(used)+' m² ('+fmt(pct)+'%); còn trống '+fmt(free)+' m². '+note;
+}
+function calcPaint(){
+  var wall=num('pl')*num('ph')-num('pd');
+  var out=document.getElementById('paintOut');
+  if(wall<=0||num('pv')<=0||num('pc')<=0){out.textContent='Kiểm tra lại kích thước tường và độ phủ ghi trên lon sơn.';return;}
+  var litres=wall*num('pc')/num('pv');
+  out.textContent='Diện tích sơn thực tế '+fmt(wall)+' m²; cần khoảng '+fmt(litres)+' lít cho '+num('pc')+' lớp. Cộng thêm hao hụt lăn và dặm vá khi chọn cỡ lon.';
+}
+function calcHook(){
+  var w=num('hw'), cap=num('hl')*Math.max(1,num('hn'));
+  var out=document.getElementById('hookOut');
+  if(w<=0||cap<=0){out.textContent='Hãy nhập cân nặng món đồ và tải trọng ghi trên bao bì móc.';return;}
+  var ratio=cap/w;
+  var note=ratio>=2?'Hệ số dư khá yên tâm với món nhẹ, vẫn kiểm tra bề mặt tường trước khi dán.':(ratio>=1.3?'Hệ số dư mỏng: cân nhắc móc tải cao hơn hoặc thêm móc chia lực.':'Quá sát hoặc vượt giới hạn: không treo bằng cách này.');
+  out.textContent='Tổng tải trọng móc '+fmt(cap)+' kg; món đồ '+fmt(w)+' kg; hệ số dư '+fmt(ratio)+' lần. '+note;
+}
+calcRoom();calcPaint();calcHook();
+</script>
+</body>
+</html>
